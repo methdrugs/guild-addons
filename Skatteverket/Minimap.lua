@@ -1,4 +1,4 @@
--- Skatteverket, the THÖNDERSTÖRM minimap button (Zach 8/11): a white
+-- Skatteverket, the offentlig sektor minimap button (Zach 8/11): a white
 -- lightning bolt on a black disc in the game's gold ring, on the minimap's
 -- edge. Click opens the panel, right-click a list of the guild's addons
 -- (Skatt, Yrken, Swedbank, and Bokföring where installed; Zach 9/11), Shift+drag
@@ -197,7 +197,7 @@ function ns.AddonMenu(owner)
 			for _, t in ipairs(todo) do root:CreateButton(t.text, t.click) end
 			if root.CreateDivider then root:CreateDivider() end
 		end
-		root:CreateTitle("THÖNDERSTÖRM")
+		root:CreateTitle(ns.GUILD)
 		-- Right under the title (Zach 12/11): who leads, and contact them.
 		root:CreateButton("Folkvald representant", function() ns.ShowTab(11) end)
 		root:CreateButton("Skatt", function() ns.ShowTab(1) end)

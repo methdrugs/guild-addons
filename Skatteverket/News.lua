@@ -12,6 +12,11 @@ local _, ns = ...
 -- enough, "restart" when the release adds files the game only reads at
 -- start; shown in red under the version.
 ns.NOTES = {
+	{ "0.35", "2026-11-29", after = "restart", {
+		"Guildet heter nu offentlig sektor. Addonsen fungerar bara i det nya guildet: tills du gått med där vilar de. Allt du har sparat (skatt, lån, yrken, arbetsordrar, Skickat och Bokföring) finns kvar och kommer tillbaka när du gått med.",
+		"Ny ikon: blixten är ersatt av en stämpel, vid minimapen och i panelen.",
+		"Swedbank 0.12.1 och Bokföring 0.7.3: samma byte av guildnamn.",
+	} },
 	{ "0.34.7", "2026-11-24", after = "reload", {
 		"Chatten: loggar guildledaren ut och guildlistan inte hunnit märka det, får du inte längre rad efter rad med No player named … is currently playing. Addonet döljer raden, väntar fem minuter och skickar det som inte kom fram när guildledaren är tillbaka.",
 		"Bokföring 0.7.2: att öppna en vendor inne i en instans (till exempel Blackrock Depths) ger inte längre ett felmeddelande.",

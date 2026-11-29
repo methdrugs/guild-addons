@@ -1,5 +1,5 @@
 -- Swedbank, the guild leader's side, on the Swedbank tab of the
--- THÖNDERSTÖRM panel with three bookmark tabs on its right edge (Zach
+-- offentlig sektor panel with three bookmark tabs on its right edge (Zach
 -- 8/11). Applications to approve
 -- (with a weekly rate) or decline; Loans running, with Fill mail, Mark
 -- sent, Add payment and Mark repaid; History of repaid and declined loans
@@ -97,7 +97,7 @@ function ns.OnBankerMessage(sender, msg)
 	ns.RefreshBanker()
 end
 
--- For the THÖNDERSTÖRM bolt (Zach 10/11): applications waiting and loans
+-- For the offentlig sektor bolt (Zach 10/11): applications waiting and loans
 -- overdue, for the leader only.
 -- An offer not answered in three days runs out and ends the application
 -- (Zach 10/11).

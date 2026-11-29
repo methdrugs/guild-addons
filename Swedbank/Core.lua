@@ -1,5 +1,5 @@
--- Swedbank: guild loans for THÖNDERSTÖRM on WoW Forever. Its pages live in
--- the THÖNDERSTÖRM panel that Skatteverket owns (0.10, Zach 8/11).
+-- Swedbank: guild loans for offentlig sektor on WoW Forever. Its pages live in
+-- the offentlig sektor panel that Skatteverket owns (0.10, Zach 8/11).
 -- A member fills in an application (amount, reason, repay by). It goes by
 -- hidden whisper to the guild leader only, never over the guild channel.
 -- The leader approves it with a weekly rate, sends the gold by mail, logs
@@ -30,8 +30,9 @@
 
 local _, ns = ...
 
-ns.GUILD = "THÖNDERSTÖRM"
-ns.VERSION = "0.12"
+-- offentlig sektor since the move of 29/11 (Zach); offentlig sektor before.
+ns.GUILD = "offentlig sektor"
+ns.VERSION = "0.12.1"
 -- The lowest weekly rate a member may ask for (Zach 10/11).
 ns.MIN_RATE = 0.03
 ns.SCHEMA = 2
@@ -252,7 +253,7 @@ function ns.Due(loan, now)
 	return left, interest, left + interest
 end
 
--- Bookmark tabs on the right edge of the THÖNDERSTÖRM panel, like the
+-- Bookmark tabs on the right edge of the offentlig sektor panel, like the
 -- spellbook's (Zach 8/11: Swedbank's pages on the side). entries are
 -- { icon, tooltip }; onClick(i). Parented to page, so they hide with it.
 function ns.SideTabs(page, panel, entries, onClick)
@@ -439,7 +440,7 @@ events:SetScript("OnEvent", function(_, event, ...)
 end)
 
 SLASH_SWEDBANK1 = "/swedbank"
--- Swedbank's pages live in a THÖNDERSTÖRM window that Skatteverket owns
+-- Swedbank's pages live in a offentlig sektor window that Skatteverket owns
 -- (Zach 8/11; its own window since 9/11, no longer a tab of one panel).
 -- Skatteverket builds them with SwedbankPanel when the window first opens.
 SwedbankPanel = {}

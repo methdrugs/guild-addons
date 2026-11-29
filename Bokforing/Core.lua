@@ -1,5 +1,5 @@
 -- Bokföring (Zach 8/11): which of his recipes earn the most on the auction
--- house. His own addon at first; in the THÖNDERSTÖRM pack since 0.3 (9/11),
+-- house. His own addon at first; in the offentlig sektor pack since 0.3 (9/11),
 -- in English, and it needs Auctionator for prices and shopping lists.
 --
 -- Recipes are read when a profession window opens, on every character, and

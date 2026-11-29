@@ -1,4 +1,4 @@
--- The THÖNDERSTÖRM windows (Zach 9/11), owned by Skatteverket: one window
+-- The offentlig sektor windows (Zach 9/11), owned by Skatteverket: one window
 -- per job instead of one panel for everything, since two panels on top of
 -- each other could not be brought to the front. Skatt (your own tax and
 -- everyone's standing), Yrken (professions, recipes and Arbetsorder, with
@@ -102,11 +102,11 @@ local function Panel(name, titleText, art)
 	local ok, f = false, nil
 	if HasTemplate("ButtonFrameTemplate") then ok, f = pcall(CreateFrame, "Frame", name, UIParent, "ButtonFrameTemplate") end
 	if ok and f then
-		-- The guild's lightning bolt, as on the minimap button (Media/Bolt.tga,
-		-- art/bolt.sh, Zach 8/11). The first portrait try left an empty
+		-- The guild's stamp, as on the minimap button (Media/Stamp.tga,
+		-- art/stamp.sh, Zach 29/11; the bolt before). The first portrait try left an empty
 		-- circle (screenshot 7/11), so every way the template versions name
 		-- the portrait is tried.
-		art = art or "Interface\\AddOns\\Skatteverket\\Media\\Bolt"
+		art = art or "Interface\\AddOns\\Skatteverket\\Media\\Stamp"
 		local portrait = f.portrait or f.Portrait or (f.PortraitContainer and f.PortraitContainer.portrait)
 			or _G[name .. "Portrait"]
 		if f.SetPortraitToAsset then
@@ -319,7 +319,7 @@ ns.HELP = {
 	{ "/skatt hjälp", "villkor och vanliga frågor" },
 	{ "/skatt sats 5", "sätt skattesatsen", leader = true },
 	{ "/swedbank kvitt", "nollställ guildbankens utlägg efter en flytt för hand", leader = true },
-	{ "/skatt ikontest", "visa blixtens fyra lägen", leader = true },
+	{ "/skatt ikontest", "visa stämpelns fyra lägen", leader = true },
 }
 
 local function HelpButton(f)
@@ -330,7 +330,7 @@ local function HelpButton(f)
 	help:SetFrameLevel(f:GetFrameLevel() + 10)
 	help:SetScript("OnEnter", function(self)
 		GameTooltip:SetOwner(self, "ANCHOR_BOTTOMLEFT")
-		GameTooltip:AddLine("THÖNDERSTÖRM: kommandon")
+		GameTooltip:AddLine(ns.GUILD .. ": kommandon")
 		for _, line in ipairs(ns.HELP) do
 			if not line.leader or IsGuildLeader() then GameTooltip:AddDoubleLine(line[1], line[2], 1, 0.82, 0, 1, 1, 1) end
 		end

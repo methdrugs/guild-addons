@@ -593,7 +593,7 @@ function ns.FindMember(text)
 	return hit
 end
 
--- A classic panel like the other THÖNDERSTÖRM windows (Zach 9/11: the first
+-- A classic panel like the other offentlig sektor windows (Zach 9/11: the first
 -- was a bare box), with the recipe's icon as portrait.
 local function BuildDialog()
 	local ok

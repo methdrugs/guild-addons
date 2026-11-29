@@ -1,5 +1,5 @@
 -- Skatteverket: Folkvald representant (Zach 11/11; its own entry under
--- THÖNDERSTÖRM since 12/11, Intresseanmälan gone). The
+-- offentlig sektor since 12/11, Intresseanmälan gone). The
 -- guild's top roles, each described by what it does; the title is only an
 -- example, and whoever applies may suggest a better one. A member applies
 -- with a required "varför just jag" (200 characters), one application at a
@@ -73,7 +73,7 @@ ns.ROLES = {
 -- The guild leader on top of the list (Zach 12/11): not elected, never in
 -- a round, only to contact.
 ns.LEADER_ROLE = { id = "gl", title = "Teamleader, utvecklare och framtidsspekulant", seats = 1,
-	duty = "Leder guildet, bygger THÖNDERSTÖRM-addonsen och tänker på skatten." }
+	duty = "Leder guildet, bygger addonsen och tänker på skatten." }
 
 -- Tickets for these go to the leader only, not the holders (Zach 12/11:
 -- Testpilot's three seats).

@@ -1,8 +1,8 @@
 ## Interface: 16001
-## Title: THÖNDERSTÖRM – Swedbank
+## Title: offentlig sektor – Swedbank
 ## Dependencies: Skatteverket
-## Notes: Guild loans for THÖNDERSTÖRM: apply in /swedbank; only the guild leader sees applications and loans.
-## Version: 0.12
+## Notes: Guild loans for offentlig sektor: apply in /swedbank; only the guild leader sees applications and loans.
+## Version: 0.12.1
 ## SavedVariables: SwedbankDB
 ## SavedVariablesPerCharacter: SwedbankCharDB
 Core.lua
