@@ -1,4 +1,4 @@
--- Swedbank, the member's side, on the Swedbank tab of the offentlig sektor
+-- Swedbank, the member's side, on the Swedbank tab of the offentlig sekt
 -- panel with two bookmark tabs on its right edge (Zach 8/11): Ansök, the
 -- application form, open only in good standing with Skatteverket; and Mina
 -- lån, where a running loan can be paid back straight into the guild bank.

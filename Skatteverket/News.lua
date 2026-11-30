@@ -12,6 +12,11 @@ local _, ns = ...
 -- enough, "restart" when the release adds files the game only reads at
 -- start; shown in red under the version.
 ns.NOTES = {
+	{ "0.35.1", "2026-11-30", after = "reload", {
+		"Guildnamnet blev offentlig sekt, eftersom offentlig sektor var upptaget. 0.35 letade efter fel namn, så addonsen vilade för alla i det nya guildet. Nu fungerar de igen, och allt du har sparat finns kvar.",
+		"Rangen Medborgare heter nu Medlem i det nya guildet. Det är fortfarande den rangen som öppnar allt i Skatteverket och låter dig ta emot arbetsordrar.",
+		"Swedbank 0.12.2 och Bokföring 0.7.4: samma rättning av guildnamnet.",
+	} },
 	{ "0.35", "2026-11-29", after = "restart", {
 		"Guildet heter nu offentlig sektor. Addonsen fungerar bara i det nya guildet: tills du gått med där vilar de. Allt du har sparat (skatt, lån, yrken, arbetsordrar, Skickat och Bokföring) finns kvar och kommer tillbaka när du gått med.",
 		"Ny ikon: blixten är ersatt av en stämpel, vid minimapen och i panelen.",

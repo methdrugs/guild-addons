@@ -1,4 +1,4 @@
--- The offentlig sektor windows (Zach 9/11), owned by Skatteverket: one window
+-- The offentlig sekt windows (Zach 9/11), owned by Skatteverket: one window
 -- per job instead of one panel for everything, since two panels on top of
 -- each other could not be brought to the front. Skatt (your own tax and
 -- everyone's standing), Yrken (professions, recipes and Arbetsorder, with
@@ -280,7 +280,7 @@ local function BuildTax()
 		ns.Adjust(selected, "F", 0)
 	end)
 	forgive:SetPoint("LEFT", give, "RIGHT", 8, 0)
-	local promote = Button(lead, "Ge Medborgare", 120, function()
+	local promote = Button(lead, "Ge " .. ns.CITIZEN_RANK, 120, function()
 		if not selected then ns.Print("klicka på en medlem först.") return end
 		ns.PromoteToCitizen(selected)
 	end)

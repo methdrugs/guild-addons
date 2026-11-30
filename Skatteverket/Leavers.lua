@@ -75,7 +75,7 @@ end
 -- is still loading, not people leaving.
 local function Compare()
 	if not ns.db or not IsInGuild() or GetNumGuildMembers() == 0 then return end
-	-- A new guild (the move to offentlig sektor, Zach 29/11): start from its
+	-- A new guild (the move to offentlig sekt, Zach 29/11): start from its
 	-- own roster, or everyone not yet moved over would show as left, and the
 	-- small new roster would never pass the loading check below. A roster
 	-- saved before 0.35 is THÖNDERSTÖRM's.

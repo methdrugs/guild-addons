@@ -1,7 +1,7 @@
 ## Interface: 16001
-## Title: offentlig sektor – Skatteverket
-## Notes: Guild tax for offentlig sektor: counts looted gold, vendor and auction sales, pays the guild bank, shows everyone's standing in /skatt.
-## Version: 0.35
+## Title: offentlig sekt – Skatteverket
+## Notes: Guild tax for offentlig sekt: counts looted gold, vendor and auction sales, pays the guild bank, shows everyone's standing in /skatt.
+## Version: 0.35.1
 ## SavedVariables: SkatteverketDB
 ## SavedVariablesPerCharacter: SkatteverketCharDB
 Core.lua

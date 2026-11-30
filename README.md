@@ -1,4 +1,4 @@
-# offentlig sektor-addons
+# offentlig sekt-addons
 
 Tre addons för WoW Forever:
 
@@ -6,7 +6,7 @@ Tre addons för WoW Forever:
 - **Swedbank** (guildlån, `/swedbank`).
 - **Bokföring** (`/bok`): vilka av dina recept som tjänar mest på auktionshuset och faktiskt säljer, inköpslistor till Auctionator och vad ditt craftande verkligen har gett. På engelska. **Kräver [Auctionator](https://www.curseforge.com/wow/addons/auctionator)**; utan det är Bokföring avstängt.
 
-Skatteverket och Swedbank fungerar bara för medlemmar i offentlig sektor; för alla andra gör de ingenting.
+Skatteverket och Swedbank fungerar bara för medlemmar i offentlig sekt; för alla andra gör de ingenting.
 
 ## Installera med WowUp (rekommenderas)
 

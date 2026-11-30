@@ -246,7 +246,7 @@ local function Build()
 	frame = Panel()
 	frame:SetSize(W, H)
 	frame:SetPoint("CENTER", 0, 40)
-	-- The same layer as the offentlig sektor panel, and to the front when
+	-- The same layer as the offentlig sekt panel, and to the front when
 	-- clicked (Zach 9/11: one stuck behind the other).
 	frame:SetFrameStrata("HIGH")
 	frame:SetToplevel(true)
@@ -1077,7 +1077,7 @@ function ns.Toggle(only)
 	ns.Refresh()
 end
 
--- For the offentlig sektor minimap button's right-click list (Zach 9/11).
+-- For the offentlig sekt minimap button's right-click list (Zach 9/11).
 BokforingAPI = {
 	Toggle = function() ns.Toggle() end,
 	-- Open on Making now, for Arbetsorder's "Till dig själv".
@@ -1118,7 +1118,7 @@ function ns.ShowButton()
 	end)
 end
 
--- Off outside offentlig sektor (Guild.lua).
+-- Off outside offentlig sekt (Guild.lua).
 function ns.Hide()
 	if frame then frame:Hide() end
 	if button then button:Hide() end

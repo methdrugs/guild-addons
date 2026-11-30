@@ -169,7 +169,8 @@ end
 
 -- Signed members get the guild rank Medborgare (Zach 7/11); the leader
 -- gives it, Skatteverket only shows who is still waiting for it.
-ns.CITIZEN_RANK = "Medborgare"
+-- Medborgare until the move; the new guild calls it Medlem (Zach 29/11).
+ns.CITIZEN_RANK = "Medlem"
 -- Ranks that count as Medborgare wherever they sit in the guild's order:
 -- the officers in Representant (Zach 12/11).
 ns.EQUAL_RANKS = { Representant = true }

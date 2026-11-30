@@ -85,7 +85,7 @@ local function Lines()
 	return lines
 end
 
--- For the offentlig sektor panel's Arbetsorder tab, "Till dig själv" (Zach
+-- For the offentlig sekt panel's Arbetsorder tab, "Till dig själv" (Zach
 -- 9/11): each list still on the go as name, crafts, made, and the number of
 -- reagents still missing.
 function ns.WorkSummary()

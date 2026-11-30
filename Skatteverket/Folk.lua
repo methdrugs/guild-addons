@@ -1,5 +1,5 @@
 -- Skatteverket: Folkvald representant (Zach 11/11; its own entry under
--- offentlig sektor since 12/11, Intresseanmälan gone). The
+-- THÖNDERSTÖRM since 12/11, Intresseanmälan gone). The
 -- guild's top roles, each described by what it does; the title is only an
 -- example, and whoever applies may suggest a better one. A member applies
 -- with a required "varför just jag" (200 characters), one application at a

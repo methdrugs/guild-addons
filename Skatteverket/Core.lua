@@ -1,4 +1,4 @@
--- Skatteverket: guild tax for offentlig sektor on WoW Forever.
+-- Skatteverket: guild tax for offentlig sekt on WoW Forever.
 -- Counts looted gold, vendor sales and auction house sales (not quest
 -- rewards, mail from players or trades), keeps the tax owed, and deposits
 -- it when the guild bank opens. Standings go over the guild addon channel
@@ -45,14 +45,14 @@
 
 local _, ns = ...
 
--- The guild, exactly as the game spells it. offentlig sektor until the move to a
--- new guild (Zach 29/11); the old name is not accepted (Zach 29/11), so the
+-- The guild, exactly as the game spells it. THÖNDERSTÖRM until the move to a
+-- new guild (Zach 29/11; "offentlig sektor" was taken); the old name is not accepted (Zach 29/11), so the
 -- addons rest in the old guild and wake when a member joins the new one.
 -- Saved data is per character and folder, never per guild: nothing is lost.
-ns.GUILD = "offentlig sektor"
-ns.VERSION = "0.35"
+ns.GUILD = "offentlig sekt"
+ns.VERSION = "0.35.1"
 -- The parts inside Skatteverket with their own number (Zach 12/11), raised
--- only when that part changes; shown under offentlig sektor in Nytt. The
+-- only when that part changes; shown under offentlig sekt in Nytt. The
 -- release's notes name it: "Yrken 0.4: ...".
 ns.PARTS = {
 	{ name = "Yrken", version = "0.5" },

@@ -1,4 +1,4 @@
--- Bokföring is for offentlig sektor (Zach 9/11). Saved data is shared by every
+-- Bokföring is for offentlig sekt (Zach 9/11). Saved data is shared by every
 -- character on the WoW account, so once any of them has been seen in the
 -- guild the account is a member's and its alts outside the guild are fine.
 -- On an account never seen in the guild Bokföring stays off, and each such
@@ -6,8 +6,8 @@
 -- leader's copy answers. Nothing shows on their side.
 local _, ns = ...
 
--- offentlig sektor since the move of 29/11 (Zach); offentlig sektor before.
-local GUILD = "offentlig sektor"
+-- offentlig sekt since the move of 29/11 (Zach; "offentlig sektor" was taken); THÖNDERSTÖRM before.
+local GUILD = "offentlig sekt"
 -- The leader's main, the full name as the guild roster shows it.
 local LEADER = { "Boohbas Bonks" }
 local PREFIX = "BokfG"

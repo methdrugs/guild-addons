@@ -1,4 +1,4 @@
--- Skatteverket, the offentlig sektor minimap button (Zach 8/11): a white
+-- Skatteverket, the offentlig sekt minimap button (Zach 8/11): a white
 -- lightning bolt on a black disc in the game's gold ring, on the minimap's
 -- edge. Click opens the panel, right-click a list of the guild's addons
 -- (Skatt, Yrken, Swedbank, and Bokföring where installed; Zach 9/11), Shift+drag
